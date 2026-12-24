@@ -24,7 +24,7 @@ Para ejecutar este proyecto, sigue estos pasos:
 
 ### Abrir en Google Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AntonioPedroza/sprint7-final-project/blob/main/S7%20Version-Estudiante-Project-ConnectaTel.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AntonioPedroza/Movilidad-urbana-y-productividad-economica/blob/main/Mobility_economy_project.ipynb)
 
 ## Guía de reproducción
 
